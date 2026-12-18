@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{font-family:'DM Sans',Arial,sans-serif;color:#09090b;background:#f3eee9;font-synthesis:none}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0}a{color:inherit}h1,h2,h3,h4,p{margin-top:0}h1,h2,h3,h4{font-family:'Space Grotesk',Arial,sans-serif}p,li{line-height:1.7}.topbar{height:85px;display:flex;align-items:center;justify-content:space-between;padding:0 3%;border-bottom:2px solid #111;position:sticky;top:0;background:#f3eee9;z-index:10;gap:20px}.logo{font-size:25px;font-weight:800;text-decoration:none;letter-spacing:-1.5px}.logo span{color:#f28bb2}.topbar nav{display:flex;gap:28px}.topbar nav a{text-decoration:none;font-weight:700}.topbar nav a:hover{color:#d64881}.button{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;background:#fff;border:2px solid #080808;border-radius:40px;box-shadow:5px 5px 0 #080808;text-decoration:none;font-weight:800;transition:transform .2s,box-shadow .2s;white-space:nowrap}.button:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 #080808}.button.pink,.pills span{background:#fbd4e3}.button.small{padding:10px 20px}.hamburger{display:none;border:0;background:transparent;font-size:26px}.hero{text-align:center;min-height:630px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:65px 20px 75px}.hero>p:first-child{font-size:21px;font-weight:700}.hero h1{font-size:clamp(64px,9.4vw,144px);line-height:.94;letter-spacing:-.075em;font-weight:800;margin:18px 0 40px}.hero-description{max-width:810px;font-size:clamp(18px,2vw,23px);line-height:1.6}.hero-description mark{background:linear-gradient(transparent 65%,#fbd4e3 65%);font-weight:800;color:inherit}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-top:30px}.ticker{overflow:hidden;background:#fbd4e3;border-top:2px solid #111;border-bottom:2px solid #111;white-space:nowrap;font-size:18px;font-weight:800;padding:12px 0}.ticker>div{width:max-content;animation:marquee 55s linear infinite}.ticker span{margin-right:15px}@keyframes marquee{to{transform:translateX(-50%)}}.section{padding:78px max(5%,calc((100vw - 1250px)/2));}.section.bordered{border-top:2px solid #111}.section h2{font-size:clamp(42px,5.2vw,70px);letter-spacing:-.06em;margin-bottom:46px;line-height:1.1}.section h2 span{box-shadow:inset 0 -17px #fbd4e3}.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:65px;align-items:start}.about-grid>div>p{font-size:21px}.pills{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.pills span{border:2px solid #111;border-radius:40px;padding:9px 16px;font-weight:800}.card{background:#fff;border:2px solid #111;border-radius:24px;box-shadow:8px 8px 0 #050505;padding:34px}.card h3{font-size:26px;letter-spacing:-.03em}.card h4{font-size:19px;margin-bottom:6px}.experience{padding:10px 0;border-bottom:1px solid #ddd}.experience:last-child{border:0}.experience ul,.project ul{padding-left:22px}.experience li,.project li{margin-bottom:10px}.muted{color:#555}.feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;background:#fbd4e3;margin-bottom:38px}.feature h3{max-width:460px}.tags{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}.tags span{padding:7px 13px;border:1.5px solid #111;border-radius:30px;background:#faf8f6;font-size:14px;font-weight:700}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}.skill-grid .card{padding:28px;min-height:235px}.skill-grid .card h3{font-size:21px}.other-education{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;margin-top:32px}.other-education .card{padding:25px}.other-education .card h3{font-size:20px}.projects{display:grid;gap:32px}.project h3{font-size:30px;margin-bottom:18px}.year{display:inline-block;background:#0b0b0b;color:#fff;border-radius:30px;padding:6px 18px;font-weight:800}.project .tags{margin:17px 0}.project ul{font-size:18px}.project .button{margin-top:12px}.leetcode-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}.stats-card{display:flex;align-items:center;justify-content:center;min-height:300px}.stats-card img{max-width:100%}.empty-stats{text-align:center;color:#555;max-width:330px}.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:27px}.cert-grid .card{min-height:240px}.cert-icon{font-size:33px;margin-bottom:22px}.cert-grid h3{font-size:23px}.contact{text-align:center;padding-top:95px;padding-bottom:100px}.contact>p{font-size:22px;max-width:650px;margin:25px auto}.contact .email{font-size:clamp(22px,3.5vw,45px);font-weight:800;text-decoration:none;overflow-wrap:anywhere;box-shadow:inset 0 -13px #fbd4e3}.footer-links{display:flex;justify-content:center;gap:36px;margin-top:60px;font-weight:800}footer{text-align:center;padding:25px;border-top:2px solid #111;font-size:14px}@media(max-width:950px){.topbar nav{gap:13px}.about-grid,.feature,.leetcode-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:680px){.topbar{height:70px}.topbar nav{display:none;position:absolute;top:69px;left:0;right:0;background:#f3eee9;padding:22px;flex-direction:column;border-bottom:2px solid #111}.topbar nav.open{display:flex}.hamburger{display:block}.topbar>.button{margin-left:auto}.hero{min-height:570px}.hero h1{font-size:clamp(48px,12vw,85px)}.hero-description{font-size:17px}.section{padding:60px 6%}.section h2{margin-bottom:34px}.about-grid>div>p{font-size:18px}.card{padding:23px;box-shadow:5px 5px 0 #111}.skill-grid,.cert-grid,.other-education{grid-template-columns:1fr}.skill-grid .card{min-height:unset}.project h3{font-size:25px}.project ul{font-size:16px}.actions{gap:12px}.button{padding:12px 17px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker>div{animation:none}.button{transition:none}}
+
+
+
+/* Recruiter Edition: off-white, charcoal and royal blue */
+:root{color-scheme:light;color:#242933;background:#fafaf8;--accent:#2563eb;--ink:#242933;--border:#dce2ec}
+body{background:#fafaf8;color:#242933}
+.topbar{background:rgba(250,250,248,.97);border-bottom:1px solid #e1e5ec;backdrop-filter:blur(14px)}
+.logo span,.topbar nav a:hover,.footer-links a:hover{color:#2563eb}
+.topbar nav a{color:#394253}
+.button{background:#fff;color:#242933;border:1px solid #cfd8e6;border-radius:12px;box-shadow:none;font-weight:700}
+.button:hover{background:#eff5ff;border-color:#2563eb;box-shadow:0 5px 16px rgba(37,99,235,.10);transform:translateY(-2px)}
+.button.pink{background:#2563eb;color:#fff;border-color:#2563eb;box-shadow:0 5px 14px rgba(37,99,235,.17)}
+.button.pink:hover{background:#1d4ed8;color:#fff}
+.hero{background:radial-gradient(ellipse at 52% 18%,#edf3ff 0,transparent 57%)}
+.hero h1{color:#242933;letter-spacing:-.07em}
+.hero-description mark{background:linear-gradient(transparent 65%,#cfe0ff 65%);color:#242933}
+.ticker{background:#edf3ff;border-top:1px solid #dce6f8;border-bottom:1px solid #dce6f8;color:#3156a5}
+.section.bordered,footer{border-color:#e3e7ee;border-width:1px}
+.section h2 span{box-shadow:inset 0 -13px #d6e5ff}
+.card{background:#fff;border:1px solid #e1e6ef;box-shadow:0 10px 30px rgba(22,35,58,.055);border-radius:18px;color:#242933}
+.card:hover{border-color:#b8cef8}
+.feature{background:#edf3ff;border-color:#d9e5fb}
+.pills span{background:#edf3ff;border:1px solid #d7e4fb;color:#254e9c}
+.tags span{background:#f5f7fb;border:1px solid #dfe6f1;color:#3e4b60}
+.muted,.empty-stats{color:#647084}
+.experience{border-color:#e6e9ef}
+.year{background:#eaf1ff;color:#1d4ed8}
+.contact .email{box-shadow:inset 0 -10px #d6e5ff}
+.cert-grid .card{min-height:195px;display:flex;flex-direction:column;justify-content:center}
+.cert-grid .card h3{margin-bottom:16px}
+.cert-icon{display:none}
+@media(max-width:680px){.topbar nav{background:#fafaf8;border-color:#e1e5ec}.card{box-shadow:0 6px 20px rgba(22,35,58,.055)}}
+
+/* Cream + Navy Blue recruiter theme */
+:root{color-scheme:light;background:#faf5eb;color:#27303c;--accent:#1e3a5f;--ink:#27303c;--border:#dcdedb;font-family:'Plus Jakarta Sans',Arial,sans-serif}
+body{background:#faf5eb;color:#27303c;font-family:'Plus Jakarta Sans',Arial,sans-serif}
+h1,h2,h3,h4,.logo,button,a,input,textarea{font-family:'Plus Jakarta Sans',Arial,sans-serif}
+.topbar{background:rgba(250,245,235,.97);border-color:#e3dfd5}
+.logo span,.topbar nav a:hover,.footer-links a:hover{color:#1e3a5f}
+.topbar nav a{color:#344153}
+.button{background:#fffdf9;color:#1e3a5f;border-color:#cbd5df}
+.button:hover{background:#eff3f8;border-color:#1e3a5f;box-shadow:0 5px 16px rgba(30,58,95,.11)}
+.button.pink{background:#1e3a5f;color:#fff;border-color:#1e3a5f;box-shadow:0 5px 14px rgba(30,58,95,.16)}
+.button.pink:hover{background:#152d4a}
+.hero{background:radial-gradient(ellipse at 50% 16%,#edf0ee 0,transparent 56%)}
+.hero h1{font-size:clamp(42px,6vw,75px);line-height:1.12;letter-spacing:-.045em;color:#27303c;margin:18px 0 30px}
+.hero-description mark{background:linear-gradient(transparent 64%,#d7e4f0 64%);color:#27303c}
+.ticker{background:#e5edf5;color:#1e3a5f;border-color:#d4dfe9}
+.section.bordered,footer{border-color:#e2ded7}
+.section h2 span{box-shadow:inset 0 -13px #d7e4f0}
+.card{background:#fffefb;color:#27303c;border:1px solid #e2e0dc;box-shadow:0 10px 30px rgba(30,58,95,.07)}
+.card:hover{border-color:#b8cbdc}
+.feature{background:#e9f0f6;border-color:#d2dfe9}
+.pills span{background:#e7eef5;border-color:#d0dce7;color:#1e3a5f}
+.tags span{background:#f6f7f6;border-color:#dfe4e8;color:#344153}
+.muted,.empty-stats{color:#637182}
+.experience{border-color:#e6e5e1}
+.year{background:#e5edf5;color:#1e3a5f}
+.contact .email{box-shadow:inset 0 -10px #d7e4f0}
+.cert-grid .card{min-height:195px;display:flex;flex-direction:column;justify-content:center}
+.cert-icon{display:none}
+@media(max-width:680px){.topbar nav{background:#faf5eb;border-color:#e3dfd5}.hero h1{font-size:clamp(38px,9vw,55px);letter-spacing:-.035em}}
+
+/* Single-line name: scales to fit the viewport without clipping */
+.hero h1 {font-size:clamp(17px, 5.1vw, 74px);white-space:nowrap;max-width:100%;letter-spacing:-.045em;line-height:1.15;}
+@media (max-width:680px){.hero h1{font-size:clamp(15px, 4.9vw, 34px);letter-spacing:-.055em;}}
